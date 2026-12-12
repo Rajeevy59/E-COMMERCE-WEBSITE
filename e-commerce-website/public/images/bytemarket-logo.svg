@@ -1,0 +1,7 @@
+<svg xmlns="http://w3.org" viewBox="0 0 260 56" width="260" height="56">
+  <rect x="2" y="6" width="44" height="44" rx="10" fill="#2563eb"/>
+  <path d="M27 14L16 30h9l-2 12 11-16h-9l2-12z" fill="#ffffff"/>
+  <text x="58" y="37" font-family="sans-serif" font-size="27" font-weight="800" fill="#1e293b">
+    Byte<tspan fill="#2563eb">Market</tspan>
+  </text>
+</svg>
