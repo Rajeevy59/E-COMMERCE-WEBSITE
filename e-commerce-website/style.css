@@ -14,16 +14,17 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
-  --buttonColor: #2a2c30;
-  --secondaryColor: #4b4f56;
-  --borderColor: #e3eaf0;
-  --backgroundColor: #f7f7f7;
-  --backgroundSecondary: #fefefe;
-  --textColor: #1e1f23;
-  --anchorColor: #535bf2;
-  --main-color: #535bf2;
-  --supporting-color: #ebf3fe;
-  --glow-color: hsl(186, 91%, 4%);
+    --buttonColor: #0f172a;
+  --secondaryColor: #334155;
+  --borderColor: #cbd5e1;
+  --backgroundColor: #f8fafc;
+  --backgroundSecondary: #ffffff;
+  --textColor: #0f172a;
+  --anchorColor: #0d9488;
+  --main-color: #0d9488;
+  --supporting-color: #ccfbf1;
+  --glow-color: hsl(175, 84%, 25%);
+
 }
 
 html {
@@ -1218,3 +1219,17 @@ footer {
   }
 }
 /***** End  media queries Section *****/
+/* ByteMarket Filter Buttons */
+.filter-btn {
+  background-color: #e2e8f0;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+  transition: all 0.2s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background-color: #0d9488 !important;
+  color: #ffffff !important;
+  border-color: #0d9488 !important;
+}

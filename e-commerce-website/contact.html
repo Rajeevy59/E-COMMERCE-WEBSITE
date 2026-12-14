@@ -4,7 +4,6 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="style.css" />
-
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
@@ -12,40 +11,39 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
-    <title>Contact Page</title>
+    <title>Contact Us — ByteMarket Tech Store</title>
   </head>
   <body>
     <!-- ========== Start Navbar ========== -->
-
     <header class="section-navbar">
       <section class="top_txt">
         <div class="head container">
           <div class="head_txt">
-            <p>Free shipping, 30-day return or refund guarantee.</p>
+            <p>Free shipping on orders over ₹999 • 30-day easy return guarantee.</p>
           </div>
           <div class="sing_in_up">
-            <a href="# ">SIGN IN</a>
-            <a href="# ">SIGN UP</a>
+            <a href="#">SIGN IN</a>
+            <a href="#">SIGN UP</a>
           </div>
         </div>
       </section>
-      <!--? ## Step 1: Don't Forget To LIKE SHARE & SUBSCRIBE TO THAPA TECHNCIAL YOUTUBE CHANNEL 👉 https://www.youtube.com/thapatechnical -->
       <div class="container">
         <div class="navbar-brand">
-          <a href="index.html">
-            <img
-              src="./images/log.png"
-              alt="thapa eCommerce logo"
-              class="logo"
-              width="80%"
-              height="auto"
-            />
+          <a href="index.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+            <svg width="36" height="36" viewBox="0 0 100 100" fill="none" xmlns="http://w3.org">
+              <rect x="6" y="6" width="88" height="88" rx="20" fill="#0F172A" stroke="#0D9488" stroke-width="6"/>
+              <path d="M32 30H54C61 30 66 34 66 40C66 44 63 47 59 49C64 51 68 55 68 60C68 67 62 71 54 71H32V30Z" stroke="#0D9488" stroke-width="6" stroke-linejoin="round"/>
+              <circle cx="52" cy="50" r="5" fill="#14B8A6"/>
+            </svg>
+            <span style="font-size: 2.2rem; font-weight: 800; color: #0F172A; letter-spacing: -0.5px;">
+              Byte<span style="color: #0D9488;">Market</span>
+            </span>
           </a>
         </div>
         <nav class="navbar">
           <ul>
             <li class="nav-item">
-              <a href="/" class="nav-link">Home </a>
+              <a href="/" class="nav-link">Home</a>
             </li>
             <li class="nav-item">
               <a href="about.html" class="nav-link">about</a>
@@ -62,20 +60,21 @@
                 class="nav-link add-to-cart-button"
                 id="cartValue"
               >
-                <i class="fa-solid fa-cart-shopping"></i> 0</a
-              >
+                <i class="fa-solid fa-cart-shopping"></i> 0
+              </a>
             </li>
           </ul>
         </nav>
       </div>
     </header>
     <!-- ========== End Navbar ========== -->
-    <!-- ========== Start About Section ========== -->
+
+    <!-- ========== Start Contact Section ========== -->
     <section class="section-contact">
       <div class="container">
-        <h2 class="section-common--heading">contact us</h2>
+        <h2 class="section-common--heading">Contact ByteMarket</h2>
         <p class="section-common--subheading">
-          Get in touch with us. We are always here to help you.
+          Have a question about specs, bulk orders, or shipping? Reach out to our team anytime.
         </p>
       </div>
 
@@ -103,7 +102,7 @@
                   id="email"
                   required
                   autocomplete="off"
-                  placeholder="abc@thapa.com"
+                  placeholder="you@example.com"
                 />
               </div>
             </div>
@@ -124,7 +123,7 @@
               <label for="message">message</label>
               <textarea
                 name="message"
-                id="message "
+                id="message"
                 cols="30"
                 rows="10"
                 placeholder="we are always here to help you."
@@ -152,23 +151,12 @@
       </div>
     </section>
 
-    <!--* ========== Start Footer Section ========== -->
-
+    <!-- ========== Start Footer Section ========== -->
     <footer class="section-footer">
       <script src="footer.js"></script>
     </footer>
-    <!-- Include the footer JavaScript file -->
-
-    <!--* ========== End Footer Section ========== -->
-
-    <!-- ========== End About Section ========== -->
+    <!-- ========== End Footer Section ========== -->
 
     <script type="module" src="/main.js"></script>
-
-    <!-- JS SCRIPT  -->
-    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-    <script>
-      AOS.init();
-    </script>
   </body>
 </html>

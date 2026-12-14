@@ -1,62 +1,62 @@
 [
   {
     "id": 1,
-    "name": "Laptop",
+    "name": "ByteBook Pro 14 Laptop",
     "category": "Computers",
-    "brand": "ExampleBrand",
-    "price": 999.99,
+    "brand": "BytePro",
+    "price": 54999,
     "stock": 50,
-    "description": "Powerful laptop with a quad-core i5 processor, 8GB RAM, 256GB SSD, and a 14-inch FHD display.",
-    "image": "../images/lapi.png"
+    "description": "Ultrabook with quad-core i5 processor, 16GB RAM, 512GB NVMe SSD, and a 14-inch anti-glare FHD display.",
+    "image": "./images/lapi.png"
   },
   {
     "id": 2,
-    "name": "Smartphone",
+    "name": "Nova X1 5G Smartphone",
     "category": "Mobiles",
     "brand": "TechGadget",
-    "price": 499.99,
+    "price": 24999,
     "stock": 100,
-    "image": "../images/iphone.png",
-    "description": "Feature-rich smartphone with a 6.2-inch screen, 12MP dual camera, 128GB storage, and a 4000mAh battery."
+    "image": "./images/iphone.png",
+    "description": "Flagship 5G smartphone with a 6.2-inch OLED screen, 50MP dual camera, 128GB storage, and 5000mAh battery."
   },
   {
     "id": 3,
-    "name": "Wireless Headphones",
+    "name": "StudioPulse ANC Headphones",
     "category": "Audio",
     "brand": "SoundBeats",
-    "price": 149.99,
+    "price": 4999,
     "stock": 30,
-    "image": "../images/headphone.png",
-    "description": "High-quality wireless headphones with over-ear design, 20 hours of battery life, and a sleek black color."
+    "image": "./images/headphone.png",
+    "description": "Active noise-canceling wireless headphones with plush over-ear cushions, 30-hour battery life, and deep bass."
   },
   {
     "id": 4,
-    "name": "Watches",
+    "name": "ChronoFit AMOLED Watch",
     "category": "Wearables",
     "brand": "FitTech",
-    "price": 199.99,
+    "price": 3499,
     "stock": 20,
-    "image": "../images/watch.png",
-    "description": "Smartwatch with a 1.3-inch AMOLED display, water-resistant design, fitness tracking features, and a stylish silver color."
+    "image": "./images/watch.png",
+    "description": "Smartwatch with a 1.3-inch always-on AMOLED display, IP68 water resistance, heart-rate tracking, and metal bezel."
   },
   {
     "id": 5,
-    "name": "Speakers",
+    "name": "AcousticBoom Bluetooth Speaker",
     "category": "Audio",
     "brand": "SoundBeats",
-    "price": 149.99,
-    "stock": 30,
-    "image": "../images/speakers.png",
-    "description": "High-quality wireless headphones with over-ear design, 20 hours of battery life, and a sleek black color."
+    "price": 2999,
+    "stock": 35,
+    "image": "./images/speakers.png",
+    "description": "360-degree portable stereo speaker with dual passive bass radiators, IPX7 splash protection, and 15-hour playtime."
   },
   {
     "id": 6,
-    "name": "Television",
+    "name": "VisionMax 4K Smart TV",
     "category": "Video",
     "brand": "Samsung",
-    "price": 199.99,
-    "stock": 20,
-    "image": "../images/tv.png",
-    "description": "Smartwatch with a 1.3-inch AMOLED display, water-resistant design, fitness tracking features, and a stylish silver color."
+    "price": 32999,
+    "stock": 15,
+    "image": "./images/tv.png",
+    "description": "43-inch 4K Ultra HD bezel-less smart television with HDR10+ support, Dolby Audio, and built-in streaming apps."
   }
 ]
